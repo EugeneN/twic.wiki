@@ -7,12 +7,12 @@
 - [https://github.com/EugeneN/twic/blob/master/dist/linux/twic](https://github.com/EugeneN/twic/blob/master/dist/linux/twic) for Linux. 
 
 
-To use `twic` one has just to run this binary. It will open user interface in a default browser. Other options, like running with Fluidapp or Electron, may be available in the future.
+**To use `twic` one has just download and run this binary**. It will open user interface in a default browser. Other options, like running with Fluidapp or Electron, may be available in the future.
 
 
-`twic` does not use a client-server architecture. Every instance has equal rights with all other. However, to sync state between these instances, it uses some cloud synchronisation mechanism. Currently it's an immutable append-only nosql database, later maybe IPFS. It's worth nothing that it uses HTTP/HTML-based UI with a client-server push based model.
+> `twic` does not use a client-server architecture. Every instance is omnipotent with all others. However, to synchronise state between these instances, it uses some cloud synchronisation mechanism. Currently it's an immutable append-only nosql database, later maybe IPFS. It's worth nothing that it uses HTTP/HTML-based UI with a client-server push based model.
 
-Being distributed and operated as a single binary, `twic` however needs another file - `twic.cfg`, in a *current directory*. This is a user config where Twitter API credentials and cloud sync db setting have to be provided. It will refuse to run unless this file will be available and will contain correct data.
+Being distributed and operated as a single binary, `twic` however **needs another file - `twic.cfg`**, in *a current directory*. This is a user config where Twitter API credentials and cloud sync db setting have to be provided. It will refuse to run unless this file will be available and will contain correct data.
 
 
 # How to configure and run twic
