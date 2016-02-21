@@ -1,11 +1,18 @@
 # How to get `twic`
 
-`twic` is distributed as a single executable binary file. To use `twic` one has just to run this binary. It will open user interface in a default browser. Other options, like running with Fluidapp or Electon, may be available in the future.
+`twic` is distributed as a single executable binary file and can be downloaded here: 
+
+- [https://github.com/EugeneN/twic/blob/master/dist/x86_64-osx/twic](https://github.com/EugeneN/twic/blob/master/dist/x86_64-osx/twic) for Mac. 
+
+- [https://github.com/EugeneN/twic/blob/master/dist/linux/twic](https://github.com/EugeneN/twic/blob/master/dist/linux/twic) for Linux. 
+
+
+To use `twic` one has just to run this binary. It will open user interface in a default browser. Other options, like running with Fluidapp or Electron, may be available in the future.
 
 
 `twic` does not use a client-server architecture. Every instance has equal rights with all other. However, to sync state between these instances, it uses some cloud synchronisation mechanism. Currently it's an immutable append-only nosql database, later maybe IPFS. It's worth nothing that it uses HTTP/HTML-based UI with a client-server push based model.
 
-Being distributed and operated as a single binary, `twic` however needs another file - `twic.cfg` in a current directory. This is a user config where Twitter API credentials and cloud sync db setting have to be provided. It will refuse to run unless this file will be available and will contain correct data.
+Being distributed and operated as a single binary, `twic` however needs another file - `twic.cfg`, in a current directory. This is a user config where Twitter API credentials and cloud sync db setting have to be provided. It will refuse to run unless this file will be available and will contain correct data.
 
 
 # How to configure and run twic
@@ -14,7 +21,7 @@ Being distributed and operated as a single binary, `twic` however needs another 
 
 - Go to https://www.firebase.com/signup/ and create a free account, then create an app or use the one provided by default. Put the database's url into the user config file like shown below.
 
-- Example user config file:
+  Example user config file:
 
   ```
   oauthConsumerKey    = "C2d...Ymf"
