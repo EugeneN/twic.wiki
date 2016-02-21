@@ -41,6 +41,6 @@ Being distributed and operated as a single binary, `twic` however needs another 
   $ twic serve
   ```
 
-  This will open `twic`'s UI in a default browser. From this moment just use the UI.
+  This will open `twic`'s UI in a default browser. From this moment just use the UI (hint: try to right-click on everything).
 
 
