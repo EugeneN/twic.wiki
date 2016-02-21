@@ -1,0 +1,39 @@
+# How to get `twic`
+
+`twic` is distributed as a single executable binary file. To use `twic` one has just to run this binary. It will open user interface in a default browser. Other options, like running with Fluidapp or Electon, may be available in the future.
+
+
+`twic` does not use a client-server architecture. Every instance has equal rights with all other. However, to sync state between these instances, it uses some cloud synchronisation mechanism. Currently it's an immutable append-only nosql database, later maybe IPFS. It's worth nothing that it uses HTTP/HTML-based UI with a client-server push based model.
+
+Being distributed and operated as a single binary, `twic` however needs another file - `twic.cfg` in a current directory. This is a user config where Twitter API credentials and cloud sync db setting have to be provided. It will refuse to run unless this file will be available and will contain correct data.
+
+
+# How to configure and run twic
+
+- Go to https://apps.twitter.com/ and create a new app, consumer key and access token. Access level may be read only, or read and write if you would like to make a retweets. Put obtained `oauthConsumerKey`, `oauthConsumerSecret`, `accessToken`, `accessTokenSecret` into the user config file. See example below.
+
+- Go to https://www.firebase.com/signup/ and create a free account, then create an app or use the one provided by default. Put the database's url into the user config file like shown below.
+
+- Example user config file:
+
+  ```
+  oauthConsumerKey    = "C2d...Ymf"
+  oauthConsumerSecret = "uYy...HZa"
+
+  accessToken         = "897..-...0lF"
+  accessTokenSecret   = "xe8...wuY"
+
+  cloudDbUrl          = "https://s...4.firebaseio.com/.json"
+
+  ```
+
+
+- Run `twic`:
+
+  ```
+  $ twic serve
+  ```
+
+  This will open `twic`'s UI in a default browser. From this moment just use the UI.
+
+
