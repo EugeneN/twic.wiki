@@ -7,7 +7,7 @@
 - [https://github.com/EugeneN/twic/blob/master/distrib/linux/twic](https://github.com/EugeneN/twic/blob/master/distrib/linux/twic) for Linux. 
 
 
-**To use `twic` one has just download and run this binary**. It will open user interface in a default browser. Other options, like running with Fluidapp or Electron, may be available in the future.
+**To use `twic` one has to download and run this binary**. It will open it's user interface in a default browser. Other options, like running with Fluidapp or Electron, may be available in the future.
 
 
 > `twic` does not use a client-server architecture. Every instance is omnipotent with all others. However, to synchronise state between these instances, it uses some cloud synchronisation mechanism. Currently it's an immutable append-only nosql database, later maybe IPFS. It's worth nothing that it uses HTTP/HTML-based UI with a client-server push based model.
