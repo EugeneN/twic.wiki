@@ -2,9 +2,9 @@
 
 `twic` is distributed as a single executable binary file and can be downloaded here: 
 
-- [https://github.com/EugeneN/twic/blob/master/dist/x86_64-osx/twic](https://github.com/EugeneN/twic/blob/master/dist/x86_64-osx/twic) for Mac. 
+- [https://github.com/EugeneN/twic/blob/master/distrib/x86_64-osx/twic](https://github.com/EugeneN/twic/blob/master/distrib/x86_64-osx/twic) for Mac. 
 
-- [https://github.com/EugeneN/twic/blob/master/dist/linux/twic](https://github.com/EugeneN/twic/blob/master/dist/linux/twic) for Linux. 
+- [https://github.com/EugeneN/twic/blob/master/distrib/linux/twic](https://github.com/EugeneN/twic/blob/master/distrib/linux/twic) for Linux. 
 
 
 **To use `twic` one has just download and run this binary**. It will open user interface in a default browser. Other options, like running with Fluidapp or Electron, may be available in the future.
