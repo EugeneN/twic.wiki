@@ -2,7 +2,7 @@
 
 `twic` is distributed both as source code and in binary form.
 
-To install it from source code please read instructions here: [https://github.com/EugeneN/twic/blob/master/README.md#my-interests-are-more-unconventional](https://github.com/EugeneN/twic/blob/master/README.md#my-interests-are-more-unconventional)
+To install it from source code please read instructions here: [https://github.com/EugeneN/twic/wiki/Build-(slow-start)](https://github.com/EugeneN/twic/wiki/Build-(slow-start))
 
 Binary distribution is a single executable binary file and can be downloaded from here: 
 
