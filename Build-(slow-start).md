@@ -7,6 +7,7 @@ Run this in a shell:
 $ git clone https://github.com/EugeneN/twic.git
 $ cd twic
 $ cd src/UI/HTTP/cs && npm install && bower install && grunt && cd -
+$ stack setup
 $ stack install
 ```
 
