@@ -8,7 +8,7 @@ Binary distribution is a single executable binary file and can be downloaded fro
 
 - [https://github.com/EugeneN/twic/blob/master/distrib/x86_64-osx/twic](https://github.com/EugeneN/twic/blob/master/distrib/x86_64-osx/twic) for Mac. 
 
-- (not ready yet) for Linux. 
+- (not built yet) for Linux. 
 
 
 **To use `twic` one has to download and run this binary**. It will open it's user interface in a default browser. Other options, like running with Fluidapp or Electron, may be available in the future.
