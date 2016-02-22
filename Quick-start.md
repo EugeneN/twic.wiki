@@ -6,9 +6,9 @@ To install it from source code please read instructions here: [https://github.co
 
 Binary distribution is a single executable binary file and can be downloaded from here: 
 
-- [https://github.com/EugeneN/twic/blob/master/distrib/x86_64-osx/twic](https://github.com/EugeneN/twic/blob/master/distrib/x86_64-osx/twic) for Mac. 
+- [https://github.com/EugeneN/twic/blob/master/distrib/x86_64-osx/twic](https://github.com/EugeneN/twic/blob/master/distrib/x86_64-osx/twic) for Mac x64. 
 
-- (not built yet) for Linux. 
+- [https://github.com/EugeneN/twic/blob/master/distrib/x86_64-linux/twic](https://github.com/EugeneN/twic/blob/master/distrib/x86_64-linux/twic) for Linux x64. 
 
 
 **To use `twic` one has to download and run this binary**. It will open it's user interface in a default browser. Other options, like running with Fluidapp or Electron, may be available in the future.
