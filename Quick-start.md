@@ -1,4 +1,4 @@
-# How to get `twic`
+# Get `twic`
 
 `twic` is distributed both as source code and in binary form.
 
