@@ -18,7 +18,7 @@ Binary distribution is a single executable binary file and can be downloaded fro
 
 Being distributed and operated as a single binary, `twic` however **needs another file - `twic.cfg`**, in *a current directory*. This is a user config where Twitter API credentials and cloud sync db setting have to be provided. It will refuse to run unless this file will be available and will contain correct data.
 
-2. Run `twic`:
+# Run `twic`:
 
   ```
   $ twic serve
